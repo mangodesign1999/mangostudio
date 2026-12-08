@@ -1,0 +1,144 @@
+/* ── Bottone tema chiaro/scuro: in alto a destra, centrato verticalmente sulla pillola dell'header ──
+   Tema chiaro: sole. Tema scuro: luna. Al clic i due simboli si trasformano l'uno nell'altro. */
+
+/* Spazio ai lati della pillola, così il bottone non la tocca mai */
+@media (min-width: 769px) {
+  nav {
+    padding: 0 88px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1000px) {
+  nav .nav-inner,
+  nav .nav-links {
+    gap: 24px;
+  }
+}
+
+.dm-btn.theme-toggle {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  margin: -24px 0 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border2);
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--text);
+  overflow: visible;
+  pointer-events: auto;
+  transform: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s, border-color 0.3s, color 0.3s;
+}
+
+.dm-btn.theme-toggle::before,
+.dm-btn.theme-toggle::after {
+  content: none;
+}
+
+.dm-btn.theme-toggle:hover,
+.dark-mode .dm-btn.theme-toggle:hover {
+  transform: scale(1.08);
+}
+
+.dm-btn.theme-toggle:active {
+  transform: scale(0.94);
+}
+
+.dark-mode .dm-btn.theme-toggle {
+  transform: none;
+}
+
+.dm-btn.theme-toggle:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.theme-toggle svg {
+  width: 22px;
+  height: 22px;
+  overflow: visible;
+  transform: rotate(0deg);
+  transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.theme-toggle .tt-core,
+.theme-toggle .tt-cut,
+.theme-toggle .tt-rays {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+}
+
+/* Sole (tema chiaro) */
+.theme-toggle .tt-core {
+  transform: scale(0.56);
+  transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.theme-toggle .tt-cut {
+  transform: translate(10px, -10px);
+  transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.theme-toggle .tt-rays {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+  transition: transform 0.6s 0.1s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s 0.1s;
+}
+
+/* Luna (tema scuro) */
+.dark-mode .theme-toggle svg {
+  transform: rotate(-90deg);
+}
+
+.dark-mode .theme-toggle .tt-core {
+  transform: scale(1);
+}
+
+.dark-mode .theme-toggle .tt-cut {
+  transform: translate(0, 0);
+}
+
+.dark-mode .theme-toggle .tt-rays {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.4);
+  transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s;
+}
+
+/* Mobile: la pillola lascia spazio a destra per il bottone */
+@media (max-width: 768px) {
+  nav {
+    padding: 0 68px 0 12px;
+  }
+
+  .dm-btn.theme-toggle {
+    display: flex;
+    right: 12px;
+    width: 44px;
+    height: 44px;
+    margin-top: -22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle svg,
+  .theme-toggle .tt-core,
+  .theme-toggle .tt-cut,
+  .theme-toggle .tt-rays {
+    transition: none;
+  }
+}
+
+/* Niente animazione al caricamento della pagina (il tema salvato viene applicato subito) */
+html:not(.tt-ready) .theme-toggle,
+html:not(.tt-ready) .theme-toggle * {
+  transition: none !important;
+}

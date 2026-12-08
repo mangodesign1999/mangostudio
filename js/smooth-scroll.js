@@ -1,4 +1,9 @@
 /* Scroll fluido con inerzia (Lenis). Disattivato se l'utente preferisce meno animazioni. */
+// Abilita l'animazione del bottone tema solo dopo il caricamento
+window.addEventListener('load', function () {
+  setTimeout(function () { document.documentElement.classList.add('tt-ready'); }, 100);
+});
+
 (function () {
   if (!window.Lenis || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 

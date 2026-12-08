@@ -945,6 +945,8 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
 .card-link{color:inherit;text-decoration:none;}
 .card-link::after{content:"";position:absolute;inset:0;}
 </style>
+<link rel="stylesheet" href="../css/nav-pill.css">
+<link rel="stylesheet" href="../css/theme-toggle.css">
 </head>
 <body>
 
@@ -973,13 +975,13 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
     </div>
     <div class="nav-right">
       <a class="nav-contact-btn" href="mailto:rmarangon.design@gmail.com">Contatti</a>
-      <div class="dm-btn" onclick="toggleDark()" title="Cambia tema chiaro/scuro"></div>
       <button class="burger-btn" onclick="toggleMenu()" aria-label="Menu">
         <div class="burger-line"></div>
         <div class="burger-line"></div>
       </button>
     </div>
   </div>
+  <button class="dm-btn theme-toggle" onclick="toggleDark()" aria-label="Cambia tema chiaro/scuro" title="Cambia tema chiaro/scuro"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="tt-mask"><rect x="-12" y="-12" width="48" height="48" fill="#fff"/><circle class="tt-cut" cx="17.5" cy="6.5" r="8" fill="#000"/></mask><circle class="tt-core" cx="12" cy="12" r="8.5" fill="currentColor" mask="url(#tt-mask)"/><g class="tt-rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(0 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(45 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(90 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(135 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(180 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(225 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(270 12 12)"/><line x1="12" y1="1.5" x2="12" y2="3.5" transform="rotate(315 12 12)"/></g></svg></button>
 </nav>
 
 <section class="project-hero">
@@ -1186,7 +1188,6 @@ window.addEventListener('DOMContentLoaded', () => {
   <a href="../index.html#projects" onclick="toggleMenu()">Progetti</a>
   <a href="../index.html#skills" onclick="toggleMenu()">Competenze</a>
   <a href="mailto:rmarangon.design@gmail.com">Contatti</a>
-  <div class="dm-btn" onclick="toggleDark()" title="Cambia tema chiaro/scuro"></div>
 </div>
 
 <!-- MOBILE NAV OVERLAY -->
@@ -1196,7 +1197,6 @@ window.addEventListener('DOMContentLoaded', () => {
   <a href="../index.html#projects" onclick="toggleMenu()">Progetti</a>
   <a href="../index.html#skills" onclick="toggleMenu()">Competenze</a>
   <a href="mailto:rmarangon.design@gmail.com">Contatti</a>
-  <div class="dm-btn" onclick="toggleDark()" title="Cambia tema chiaro/scuro"></div>
 </div>
 
 <script>

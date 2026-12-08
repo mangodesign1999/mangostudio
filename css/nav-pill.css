@@ -1,0 +1,119 @@
+/* ── Header a pillola (condiviso da tutte le pagine) ── */
+nav {
+  top: 16px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  pointer-events: none;
+}
+
+nav .nav-inner {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 7px 7px 7px 26px;
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border2);
+  border-radius: 999px;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+nav .nav-name {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav .header-logo {
+  display: block;
+  height: 17px;
+  width: auto;
+  color: var(--text);
+}
+
+nav .nav-center {
+  position: static;
+  transform: none;
+}
+
+nav .nav-links {
+  gap: 32px;
+}
+
+nav .nav-links a {
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+nav .nav-links a::before {
+  color: var(--text);
+  opacity: 0.75;
+}
+
+nav .nav-right {
+  gap: 14px;
+}
+
+nav .nav-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  background: var(--text);
+  color: var(--bg);
+  border: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  transition: opacity 0.2s;
+}
+
+nav .nav-contact-btn::after {
+  content: '↗';
+  font-size: 0.95em;
+}
+
+nav .nav-contact-btn:hover {
+  background: var(--text);
+  color: var(--bg);
+  opacity: 0.85;
+}
+
+nav .burger-btn {
+  width: 40px;
+  height: 40px;
+  background: var(--text);
+  border: none;
+}
+
+nav .burger-line {
+  background: var(--bg);
+}
+
+@media (max-width: 768px) {
+  nav {
+    top: 12px;
+    padding: 0 12px;
+  }
+
+  nav .nav-inner {
+    width: 100%;
+    gap: 16px;
+    padding: 6px 6px 6px 20px;
+  }
+}
