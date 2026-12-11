@@ -113,18 +113,22 @@
   transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s;
 }
 
-/* Mobile: la pillola lascia spazio a destra per il bottone */
+/* Mobile: il bottone sta fisso in basso a destra, la pillola occupa tutta la larghezza */
 @media (max-width: 768px) {
   nav {
-    padding: 0 68px 0 12px;
+    padding: 0 12px;
   }
 
   .dm-btn.theme-toggle {
     display: flex;
-    right: 12px;
-    width: 44px;
-    height: 44px;
-    margin-top: -22px;
+    position: fixed;
+    top: auto;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   }
 }
 

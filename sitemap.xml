@@ -6,6 +6,18 @@
     <image:image><image:loc>https://mangostudio.it/OG/home.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://mangostudio.it/progetti/ysl</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://mangostudio.it/OG/poster-ysl.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/sf1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/sf2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/sf3.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/sf4.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/sf5.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/Model.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Adv%20Ysl/WEBP/product.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://mangostudio.it/progetti/tabasco</loc>
     <lastmod>2026-11-27</lastmod>
     <image:image><image:loc>https://mangostudio.it/OG/poster-tabasco.jpg</image:loc></image:image>
@@ -86,6 +98,7 @@
     <loc>https://mangostudio.it/progetti/misematch</loc>
     <lastmod>2026-11-27</lastmod>
     <image:image><image:loc>https://mangostudio.it/Misematch/WEBP/Cartellone.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Misematch/WEBP/Vetrina.webp</image:loc></image:image>
     <image:image><image:loc>https://mangostudio.it/Misematch/WEBP/logo%20mockup.webp</image:loc></image:image>
     <image:image><image:loc>https://mangostudio.it/Misematch/Hanger.jpg</image:loc></image:image>
     <image:image><image:loc>https://mangostudio.it/Misematch/WEBP/paper-bag-mockup-with-shadow-overlay-v1-isometric.webp</image:loc></image:image>

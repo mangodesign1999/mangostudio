@@ -114,6 +114,172 @@ nav .burger-line {
   nav .nav-inner {
     width: 100%;
     gap: 16px;
-    padding: 6px 6px 6px 20px;
+    padding: 6px 6px 6px 24px;
   }
+
+  nav .header-logo {
+    height: 20px;
+  }
+
+  nav .burger-btn {
+    width: 54px;
+    height: 54px;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  nav .burger-btn .burger-line {
+    width: 22px;
+    height: 2px;
+  }
+
+  body.menu-open nav .burger-btn .burger-line:nth-child(1) {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  body.menu-open nav .burger-btn .burger-line:nth-child(2) {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+}
+
+/* ── Mobile: header solo con logo e burger; "Contatti" diventa la CTA dentro il menù ── */
+@media (max-width: 768px) {
+  nav .nav-contact-btn,
+  nav .nav-center {
+    display: none !important;
+  }
+
+  .mobile-nav a[href^="mailto:"] {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 16px 32px;
+    border-radius: 999px;
+    background: var(--text);
+    color: var(--bg);
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .mobile-nav a[href^="mailto:"]::after {
+    content: '↗';
+    font-size: 0.95em;
+  }
+}
+
+/* ── Menù mobile: social e pulsante di chiusura sovrapposto al burger ── */
+.mobile-nav-social {
+  display: flex;
+  gap: 28px;
+  margin-top: 8px;
+}
+
+.mobile-nav .mobile-nav-social a {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text2);
+}
+
+@media (max-width: 768px) {
+  /* Stessa misura e posizione del burger: top/right = margine header (12) + bordo (1) + padding pillola (6) */
+  .mobile-nav .close-mobile {
+    top: 19px;
+    right: 19px;
+    width: 54px;
+    height: 54px;
+    border: none;
+    background: var(--text);
+    font-size: 0;
+    color: transparent;
+  }
+
+  .mobile-nav .close-mobile::before,
+  .mobile-nav .close-mobile::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 22px;
+    height: 2px;
+    margin: -1px 0 0 -11px;
+    background: var(--bg);
+    transform: rotate(45deg);
+  }
+
+  .mobile-nav .close-mobile::after {
+    transform: rotate(-45deg);
+  }
+}
+
+/* ── Apertura del menù mobile: dissolvenza del fondo + voci a cascata dal basso ── */
+.mobile-nav {
+  transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+}
+
+.mobile-nav.active {
+  transition: opacity 0.35s ease, visibility 0s linear 0s;
+}
+
+.mobile-nav > a,
+.mobile-nav > .mobile-nav-social {
+  opacity: 0;
+  transform: translateY(24px);
+  filter: blur(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, filter 0.2s ease;
+}
+
+.mobile-nav.active > a,
+.mobile-nav.active > .mobile-nav-social {
+  opacity: 1;
+  transform: none;
+  filter: none;
+  transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+}
+
+.mobile-nav.active > :nth-child(2) { transition-delay: 0.10s; }
+.mobile-nav.active > :nth-child(3) { transition-delay: 0.16s; }
+.mobile-nav.active > :nth-child(4) { transition-delay: 0.22s; }
+.mobile-nav.active > :nth-child(5) { transition-delay: 0.28s; }
+.mobile-nav.active > :nth-child(6) { transition-delay: 0.34s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-nav > a,
+  .mobile-nav > .mobile-nav-social {
+    transform: none;
+    filter: none;
+  }
+}
+
+/* ── Footer nero con testi bianchi (tutte le pagine) ── */
+footer {
+  background: #000;
+  color: #fff;
+  border-top: none;
+}
+
+footer span,
+footer a,
+footer .footer-inner span,
+footer .footer-inner a {
+  color: #fff;
+}
+
+footer a {
+  transition: opacity 0.2s;
+}
+
+footer a:hover,
+footer .footer-inner a:hover {
+  color: #fff;
+  opacity: 0.6;
+}
+
+/* In tema scuro una linea sottile separa il footer dalla pagina */
+.dark-mode footer {
+  border-top: 0.5px solid rgba(255, 255, 255, 0.12);
 }
