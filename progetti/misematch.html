@@ -947,6 +947,7 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
 </style>
 <link rel="stylesheet" href="../css/nav-pill.css">
 <link rel="stylesheet" href="../css/theme-toggle.css">
+<link rel="stylesheet" href="../css/hscroll-gallery.css">
 </head>
 <body>
 
@@ -997,12 +998,16 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
   </div>
 </section>
 
-<section class="project-gallery">
-  <img width="4000" height="3000" src="../Misematch/WEBP/web/Cartellone-1600.webp" srcset="../Misematch/WEBP/web/Cartellone-960.webp 960w, ../Misematch/WEBP/web/Cartellone-1600.webp 1600w, ../Misematch/WEBP/web/Cartellone-2560.webp 2560w" sizes="100vw" alt="Cartellone pubblicitario Misematch">
-  <img width="3000" height="2250" src="../Misematch/WEBP/web/logo%20mockup-1600.webp" srcset="../Misematch/WEBP/web/logo%20mockup-960.webp 960w, ../Misematch/WEBP/web/logo%20mockup-1600.webp 1600w, ../Misematch/WEBP/web/logo%20mockup-2560.webp 2560w" sizes="100vw" alt="Mockup del logo Misematch" loading="lazy" decoding="async">
-  <img width="1920" height="1262" src="../Misematch/web/Hanger-1600.webp" srcset="../Misematch/web/Hanger-960.webp 960w, ../Misematch/web/Hanger-1600.webp 1600w, ../Misematch/web/Hanger-1920.webp 1920w" sizes="100vw" alt="Gruccia Misematch" loading="lazy" decoding="async">
-  <img width="5000" height="3335" src="../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-1600.webp" srcset="../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-960.webp 960w, ../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-1600.webp 1600w, ../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-2560.webp 2560w" sizes="100vw" alt="Shopper di carta Misematch" loading="lazy" decoding="async">
-  <img width="3000" height="4500" src="../Misematch/WEBP/web/Label-1600.webp" srcset="../Misematch/WEBP/web/Label-960.webp 960w, ../Misematch/WEBP/web/Label-1600.webp 1600w, ../Misematch/WEBP/web/Label-2560.webp 2560w" sizes="100vw" alt="Etichetta Misematch" loading="lazy" decoding="async">
+<section class="hscroll" aria-label="Galleria del progetto">
+  <div class="hscroll-sticky">
+    <div class="hscroll-track">
+      <img width="4000" height="3000" src="../Misematch/WEBP/web/Cartellone-1600.webp" srcset="../Misematch/WEBP/web/Cartellone-960.webp 960w, ../Misematch/WEBP/web/Cartellone-1600.webp 1600w, ../Misematch/WEBP/web/Cartellone-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Cartellone pubblicitario Misematch" decoding="async">
+      <img width="3000" height="2250" src="../Misematch/WEBP/web/logo%20mockup-1600.webp" srcset="../Misematch/WEBP/web/logo%20mockup-960.webp 960w, ../Misematch/WEBP/web/logo%20mockup-1600.webp 1600w, ../Misematch/WEBP/web/logo%20mockup-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Mockup del logo Misematch" decoding="async">
+      <img width="1920" height="1262" src="../Misematch/web/Hanger-1600.webp" srcset="../Misematch/web/Hanger-960.webp 960w, ../Misematch/web/Hanger-1600.webp 1600w, ../Misematch/web/Hanger-1920.webp 1920w" sizes="(max-width: 768px) 90vw, 75vw" alt="Gruccia Misematch" decoding="async">
+      <img width="5000" height="3335" src="../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-1600.webp" srcset="../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-960.webp 960w, ../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-1600.webp 1600w, ../Misematch/WEBP/web/paper-bag-mockup-with-shadow-overlay-v1-isometric-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Shopper di carta Misematch" decoding="async">
+      <img width="3000" height="4500" src="../Misematch/WEBP/web/Label-1600.webp" srcset="../Misematch/WEBP/web/Label-960.webp 960w, ../Misematch/WEBP/web/Label-1600.webp 1600w, ../Misematch/WEBP/web/Label-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Etichetta Misematch" decoding="async">
+    </div>
+  </div>
 </section>
 
 
@@ -1213,6 +1218,7 @@ window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('video[data-lazy-video]').forEach((video) => lazyVideos.observe(video));
 })();
 </script>
+<script src="../js/hscroll-gallery.js" defer></script>
 <script src="../js/lenis.min.js" defer></script>
 <script src="../js/smooth-scroll.js" defer></script>
 </body>

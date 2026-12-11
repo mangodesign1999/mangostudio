@@ -945,6 +945,7 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
 </style>
 <link rel="stylesheet" href="../css/nav-pill.css">
 <link rel="stylesheet" href="../css/theme-toggle.css">
+<link rel="stylesheet" href="../css/hscroll-gallery.css">
 </head>
 <body>
 
@@ -995,12 +996,16 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
   </div>
 </section>
 
-<section class="project-gallery">
-  <img width="4000" height="3000" src="../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-2560.webp 2560w" sizes="100vw" alt="Cartellone pubblicitario Cajiga Inmuebles">
-  <img src="../Cajiga%20Inmuebles/WEBP/Business_Card_Cajiga_Inmuebles.webp" alt="Biglietto da visita Cajiga Inmuebles">
-  <img width="4000" height="4000" src="../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-2560.webp 2560w" sizes="100vw" alt="Polo Cajiga Inmuebles" loading="lazy" decoding="async">
-  <img width="4000" height="3000" src="../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-2560.webp 2560w" sizes="100vw" alt="Set di poster Cajiga Inmuebles" loading="lazy" decoding="async">
-  <img src="../Cajiga%20Inmuebles/WEBP/Construction_Cap_Cajiga_Inmuebles.webp" alt="Elmetto da cantiere Cajiga Inmuebles">
+<section class="hscroll" aria-label="Galleria del progetto">
+  <div class="hscroll-sticky">
+    <div class="hscroll-track">
+      <img width="4000" height="3000" src="../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Fence_Billboard_Cajiga_Inmuebles-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Cartellone pubblicitario Cajiga Inmuebles" decoding="async">
+      <img src="../Cajiga%20Inmuebles/WEBP/Business_Card_Cajiga_Inmuebles.webp" alt="Biglietto da visita Cajiga Inmuebles" decoding="async">
+      <img width="4000" height="4000" src="../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Polo_Shirt_Cajiga_Inmuebles-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Polo Cajiga Inmuebles" decoding="async">
+      <img width="4000" height="3000" src="../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-1600.webp" srcset="../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-960.webp 960w, ../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-1600.webp 1600w, ../Cajiga%20Inmuebles/WEBP/web/Free_Poster_Set_Mockup_1-2560.webp 2560w" sizes="(max-width: 768px) 90vw, 75vw" alt="Set di poster Cajiga Inmuebles" decoding="async">
+      <img src="../Cajiga%20Inmuebles/WEBP/Construction_Cap_Cajiga_Inmuebles.webp" alt="Elmetto da cantiere Cajiga Inmuebles" decoding="async">
+    </div>
+  </div>
 </section>
 
 
@@ -1211,6 +1216,7 @@ window.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('video[data-lazy-video]').forEach((video) => lazyVideos.observe(video));
 })();
 </script>
+<script src="../js/hscroll-gallery.js" defer></script>
 <script src="../js/lenis.min.js" defer></script>
 <script src="../js/smooth-scroll.js" defer></script>
 </body>
