@@ -453,7 +453,26 @@ body.menu-open .burger-line:nth-child(2) {
   max-width: 100%;
 }
 
+.project-credits {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 8px 40px;
+  margin-top: 8px;
+}
+.project-credits dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+}
+.project-credits dd {
+  font-size: 14px;
+  color: var(--text);
+}
+
 @media(max-width: 768px) {
+  .project-credits { grid-template-columns: 1fr 1fr; }
   .project-hero {
     grid-template-columns: 1fr;
     padding-top: 120px;
@@ -988,6 +1007,9 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
   <div>
     <h1 class="project-title">Redbox Series</h1>
     <div class="project-meta">Stampa e packaging · 2025</div>
+    <dl class="project-credits">
+      <div><dt>Art director</dt><dd>Davide Brusegan</dd></div>
+    </dl>
   </div>
   <div class="project-description">
     <h2>Il progetto</h2>
