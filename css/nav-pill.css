@@ -283,3 +283,90 @@ footer .footer-inner a:hover {
 .dark-mode footer {
   border-top: 0.5px solid rgba(255, 255, 255, 0.12);
 }
+
+/* ── Testo "rolling" nei link e nel bottone Contatti (js/nav-roll.js) ──
+   Ogni lettera ha sotto di sé una copia (text-shadow); all'hover sale di una riga, a cascata.
+   La curva approssima lo spring di Framer senza rimbalzo (0,4 s, bounce 0). */
+nav .nav-links {
+  gap: 4px;
+}
+
+nav .nav-links a.has-roll {
+  display: inline-flex;
+  align-items: center;
+  overflow: visible;
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: transparent;
+  transition: background-color 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+nav .nav-links a.has-roll::before,
+nav .nav-links a.has-roll::after {
+  content: none;
+}
+
+nav .roll {
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.2em;
+  height: 1.2em;
+  vertical-align: top;
+}
+
+nav .roll-c {
+  display: block;
+  text-shadow: 0 1.2em 0 currentColor;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  backface-visibility: hidden;
+}
+
+nav .nav-links a.has-roll .roll {
+  opacity: 0.75;
+  transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+nav .nav-contact-btn:hover {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  nav .nav-links a.has-roll:hover {
+    background: color-mix(in srgb, var(--text) 8%, transparent);
+  }
+
+  nav .nav-links a.has-roll:hover .roll {
+    opacity: 1;
+  }
+
+  nav a.has-roll:hover .roll-c {
+    transform: translateY(-1.2em);
+  }
+}
+
+nav a.has-roll:focus-visible .roll-c {
+  transform: translateY(-1.2em);
+}
+
+/* Burger: le due linee ruotano fino a formare la X (135° / 225°), come nel componente Framer */
+@media (max-width: 768px) {
+  nav .burger-btn .burger-line {
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s;
+  }
+
+  body.menu-open nav .burger-btn .burger-line:nth-child(1) {
+    transform: translateY(4px) rotate(135deg);
+  }
+
+  body.menu-open nav .burger-btn .burger-line:nth-child(2) {
+    transform: translateY(-4px) rotate(225deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav .roll-c,
+  nav .burger-btn .burger-line {
+    transition: none;
+  }
+}
