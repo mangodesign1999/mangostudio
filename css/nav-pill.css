@@ -370,3 +370,49 @@ nav a.has-roll:focus-visible .roll-c {
     transition: none;
   }
 }
+
+/* ── Selettore lingua IT / EN nel footer ──
+   Eredita dimensione e stile dal testo del footer; la lingua attiva è piena, l'altra attenuata. */
+footer .lang-switch {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.4em;
+  white-space: nowrap;
+}
+
+footer .lang-switch > span,
+footer .lang-switch > a {
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-decoration: none;
+  color: #fff;
+}
+
+footer .lang-switch > a + span::before,
+footer .lang-switch > span + a::before {
+  content: '/';
+  margin-right: 0.4em;
+  opacity: 0.4;
+}
+
+footer .lang-switch > a {
+  opacity: 0.5;
+}
+
+footer .lang-switch > a:hover,
+footer .lang-switch > a:focus-visible {
+  opacity: 1;
+}
+
+footer .lang-switch > a:focus-visible {
+  outline: 1px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Le regole mobile del footer allargano gli span a tutta riga: il selettore resta compatto */
+footer .footer-right .lang-switch,
+footer .footer-right .lang-switch > span {
+  width: auto;
+  margin-top: 0;
+}
