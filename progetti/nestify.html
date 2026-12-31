@@ -6,7 +6,7 @@
 <title>Nestify: UI/UX per gli alloggi universitari | Riccardo Marangon</title>
 <meta name="description" content="Nestify: progetto UI/UX sul problema degli alloggi per studenti, partendo da una ricerca sul mercato immobiliare delle città universitarie italiane. Di Riccardo Marangon.">
 <meta name="author" content="Riccardo Marangon">
-<meta name="robots" content="noindex, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://mangostudio.it/progetti/nestify">
 
 <!-- Open Graph / Facebook / LinkedIn -->
@@ -43,7 +43,7 @@
       "image": "https://mangostudio.it/OG/nestify.jpg",
       "inLanguage": "it-IT",
       "genre": "UI/UX Design",
-      "dateCreated": "2026",
+      "dateCreated": "2025",
       "creator": {
         "@type": "Person",
         "@id": "https://mangostudio.it/#person",
@@ -1069,6 +1069,330 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
 
 .card-link{color:inherit;text-decoration:none;}
 .card-link::after{content:"";position:absolute;inset:0;}
+
+/* ── CREDITI ── */
+.project-credits {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 8px 40px;
+  margin-top: 8px;
+}
+.project-credits dt {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+}
+.project-credits dd { font-size: 14px; color: var(--text); }
+
+/* ── CASE STUDY ── */
+.cs-cover {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 32px 140px;
+}
+.cs-cover img {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+.cs-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px 160px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+}
+.cs-section--flush { padding-top: 0; }
+.cs-head {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+.cs-num {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+  margin-bottom: 8px;
+}
+.cs-title {
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.cs-body {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  min-width: 0;
+}
+.cs-lead {
+  font-size: clamp(20px, 1.6vw, 26px);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  max-width: 34em;
+  text-wrap: pretty;
+}
+.cs-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text2);
+  max-width: 38em;
+  text-wrap: pretty;
+}
+.cs-sub {
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text3);
+  margin-bottom: 14px;
+}
+.cs-source { font-size: 11px; color: var(--text3); margin-top: 14px; }
+.cs-body > .cs-source { margin-top: -40px; }
+
+.cs-figure { margin: 0; }
+.cs-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 0.5px solid var(--border);
+  background: #fff;
+}
+.cs-figure figcaption { font-size: 12px; color: var(--text3); margin-top: 10px; }
+
+.cs-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.cs-grid-2--center { align-items: center; gap: 40px; }
+
+/* Numeri */
+.cs-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.cs-metric { border-top: 0.5px solid var(--border2); padding-top: 16px; }
+.cs-metric b {
+  display: block;
+  font-size: clamp(32px, 3vw, 44px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.cs-metric span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text2);
+  margin-top: 8px;
+}
+
+/* Citazioni */
+.cs-quotes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.cs-quote {
+  margin: 0;
+  padding: 28px;
+  font-size: 16px;
+  line-height: 1.55;
+  background: var(--bg2);
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Barre */
+.cs-bars { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.cs-bar {
+  display: grid;
+  grid-template-columns: 180px 1fr 44px;
+  align-items: center;
+  gap: 16px;
+  font-size: 14px;
+}
+.cs-bar b { font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
+.cs-bar-track {
+  display: block;
+  height: 10px;
+  background: var(--bg2);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.cs-bar-fill {
+  display: block;
+  height: 100%;
+  width: var(--v);
+  background: #665CEB;
+  border-radius: 99px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1s cubic-bezier(0.2, 0.65, 0.35, 1);
+}
+.cs-bars.active .cs-bar-fill { transform: scaleX(1); }
+.cs-bar:nth-child(2) .cs-bar-fill { transition-delay: 0.06s; }
+.cs-bar:nth-child(3) .cs-bar-fill { transition-delay: 0.12s; }
+.cs-bar:nth-child(4) .cs-bar-fill { transition-delay: 0.18s; }
+.cs-bar:nth-child(5) .cs-bar-fill { transition-delay: 0.24s; }
+.cs-bar:nth-child(6) .cs-bar-fill { transition-delay: 0.30s; }
+
+/* Card */
+.cs-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.cs-card {
+  padding: 24px;
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+}
+.cs-card h3 { font-size: 16px; font-weight: 500; margin-bottom: 8px; }
+.cs-card p { font-size: 14px; line-height: 1.6; color: var(--text2); }
+
+/* Funzioni */
+.cs-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.cs-feature {
+  padding: 28px;
+  background: var(--bg2);
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+}
+.cs-feature-num {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 0.5px solid var(--border2);
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+.cs-feature h3 { font-size: 22px; font-weight: 400; letter-spacing: -0.01em; margin-bottom: 8px; }
+.cs-feature p { font-size: 14px; line-height: 1.6; color: var(--text2); }
+.cs-feature--accent { background: #665CEB; border-color: #665CEB; color: #fff; }
+.cs-feature--accent p { color: rgba(255, 255, 255, 0.82); }
+.cs-feature--accent .cs-feature-num { border-color: rgba(255, 255, 255, 0.5); }
+
+/* Palette */
+.cs-palette {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+.cs-swatch { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.cs-swatch b { font-weight: 500; margin-top: 8px; }
+.cs-swatch span:last-child { font-size: 12px; color: var(--text3); }
+.cs-swatch-chip {
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+}
+.cs-swatch-chip--light { border: 0.5px solid var(--border2); }
+
+/* Persone */
+.cs-personas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.cs-persona {
+  padding: 24px;
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+}
+.cs-persona img {
+  display: block;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: #F5F5F5;
+  margin-bottom: 20px;
+}
+.cs-persona h3 { font-size: 16px; font-weight: 500; }
+.cs-persona-role { display: block; font-size: 12px; color: var(--text3); margin-bottom: 12px; }
+.cs-persona p { font-size: 14px; line-height: 1.6; color: var(--text2); }
+
+/* Schermate */
+.cs-screens {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 24px;
+}
+.cs-screens figure { margin: 0; min-width: 0; }
+.cs-screens img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  border: 0.5px solid var(--border);
+  box-shadow: 0 20px 40px -24px rgba(17, 17, 16, 0.35);
+}
+.cs-screens figcaption { font-size: 12px; color: var(--text3); margin-top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-bar-fill { transform: none; transition: none; }
+}
+
+@media (max-width: 1024px) {
+  .cs-section--wide { grid-template-columns: 1fr; }
+  .cs-section--wide .cs-head { position: static; }
+}
+
+@media (max-width: 768px) {
+  .project-credits { grid-template-columns: 1fr 1fr; }
+  .project-stats { padding: 0 20px; margin-bottom: 60px; }
+  .stats-container { grid-template-columns: 1fr; gap: 40px; padding: 28px 20px; }
+  .stats-metrics { gap: 12px; }
+  .metric-val { font-size: 24px; }
+  .cs-cover { padding: 0 20px 100px; }
+  .cs-section {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 0 20px 110px;
+  }
+  .cs-head { position: static; }
+  .cs-section--flush .cs-head { display: none; }
+  .cs-body { gap: 44px; }
+  .cs-body > .cs-source { margin-top: -30px; }
+  .cs-grid-2,
+  .cs-quotes,
+  .cs-cards,
+  .cs-features,
+  .cs-personas { grid-template-columns: 1fr; }
+  .cs-metrics { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  .cs-palette { grid-template-columns: repeat(3, 1fr); }
+  .cs-bar { grid-template-columns: 112px 1fr 36px; gap: 12px; font-size: 13px; }
+  .cs-screens {
+    display: flex;
+    gap: 16px;
+    margin: 0 -20px;
+    padding: 0 20px 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .cs-screens::-webkit-scrollbar { display: none; }
+  .cs-screens figure { flex: 0 0 62vw; scroll-snap-align: center; }
+}
+.cs-section--tight { padding-bottom: 40px; }
 </style>
 <link rel="stylesheet" href="../css/nav-pill.css">
 <link rel="stylesheet" href="../css/theme-toggle.css">
@@ -1112,13 +1436,49 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
 <section class="project-hero">
   <div>
     <h1 class="project-title">Nestify</h1>
-    <div class="project-meta">UI / UX · 2026</div>
+    <div class="project-meta">UI / UX · Tesi magistrale · 2025</div>
+    <dl class="project-credits">
+      <div><dt>Università</dt><dd>Iuav di Venezia</dd></div>
+      <div><dt>Relatrice</dt><dd>Stefania Tonin</dd></div>
+      <div><dt>Correlatore</dt><dd>Giovanni Sinni</dd></div>
+    </dl>
   </div>
   <div class="project-description">
     <h2>Il progetto</h2>
     <p>
-      Il progetto affronta il problema degli alloggi per studenti e le difficoltà economiche e sociali che ne derivano. Partendo da un'analisi del mercato immobiliare nelle città universitarie italiane, mettiamo in luce le principali sfide che i giovani incontrano nella ricerca di soluzioni abitative accessibili ed economicamente sostenibili, aggravate dalla concorrenza degli affitti turistici brevi.
+      Nestify è la piattaforma che ho progettato per la mia tesi magistrale: un servizio digitale che aiuta gli studenti fuori sede a trovare casa, firmare il contratto e gestire l'alloggio. In più, chi lascia la stanza vuota per qualche giorno può subaffittarla a uno studente di passaggio in città.
     </p>
+  </div>
+</section>
+
+<div class="cs-cover">
+  <img width="2372" height="3588" src="../Nestify/WEBP/web/cover-1600.webp" srcset="../Nestify/WEBP/web/cover-960.webp 960w, ../Nestify/WEBP/web/cover-1600.webp 1600w, ../Nestify/WEBP/cover.webp 2372w" sizes="(max-width: 768px) 90vw, 620px" alt="Schermata iniziale dell'app Nestify su smartphone" fetchpriority="high">
+</div>
+
+<!-- 01 · IL PROBLEMA -->
+<section class="cs-section cs-section--tight">
+  <header class="cs-head">
+    <span class="cs-num">01</span>
+    <h2 class="cs-title">Il problema</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-lead">
+      Per uno studente fuori sede trovare casa è diventato difficile: gli affitti crescono, le stanze disponibili non bastano e nelle città più turistiche si compete con gli affitti brevi.
+    </p>
+    <p class="cs-text">
+      Venezia è la seconda città al mondo per sovraffollamento turistico, con circa 8.000 appartamenti su Airbnb, 301 ogni 10.000 abitanti. La ricerca di una stanza dura in media dai 2 ai 6 mesi, il 76% dei contratti è transitorio e in un caso su quattro la stanza è più piccola di 9 m².
+    </p>
+
+    <div>
+      <h3 class="cs-sub">Perché non si trova casa?</h3>
+      <div class="cs-metrics">
+        <div class="cs-metric"><b>53%</b><span>Costi eccessivi</span></div>
+        <div class="cs-metric"><b>42%</b><span>Condizioni inaccettabili</span></div>
+        <div class="cs-metric"><b>36%</b><span>Alloggi introvabili</span></div>
+        <div class="cs-metric"><b>30%</b><span>Annunci falsi</span></div>
+      </div>
+      <p class="cs-source">Fonte: UDU, Emergenza Fuori Sede, 2023. Campione di oltre 20.000 studenti.</p>
+    </div>
   </div>
 </section>
 
@@ -1186,10 +1546,296 @@ body:not(.dark-mode) .card-overlay { background: rgba(17,17,16,0.5); }
   </div>
 </section>
 
-<section class="project-gallery">
-  <img width="1800" height="1020" src="../Nestify/WEBP/web/problema-1600.webp" srcset="../Nestify/WEBP/web/problema-960.webp 960w, ../Nestify/WEBP/web/problema-1600.webp 1600w, ../Nestify/WEBP/web/problema-1800.webp 1800w" sizes="100vw" alt="Nestify: il problema degli alloggi per studenti">
+<section class="cs-section cs-section--flush">
+  <div class="cs-head" aria-hidden="true"></div>
+  <div class="cs-body">
+    <div class="cs-quotes">
+      <blockquote class="cs-quote">“Pago 400€ per una casa che non ha porte. Non ci sono né nelle camere né nel bagno, abbiamo solo tende.”</blockquote>
+      <blockquote class="cs-quote">“Ca’ Foscari è l’unico ateneo presso il quale posso conseguire il titolo che desidero di laurea magistrale. Dati i costi rischio di perdere l’opportunità.”</blockquote>
+    </div>
+    <p class="cs-source">Testimonianze di studenti veneziani da “9mq | Perimetri dell’abitare”, Pedri Stocco e Rizzi, 2024. 1.071 risposte valide.</p>
+    <figure class="cs-figure">
+      <img width="1800" height="1006" loading="lazy" decoding="async" src="../Nestify/WEBP/web/problema-1600.webp" srcset="../Nestify/WEBP/web/problema-960.webp 960w, ../Nestify/WEBP/web/problema-1600.webp 1600w, ../Nestify/WEBP/web/problema-1800.webp 1800w" sizes="(max-width: 768px) 90vw, 60vw" alt="Nestify: il problema degli alloggi per studenti">
+    </figure>
+  </div>
 </section>
 
+<!-- 02 · STATO DELL'ARTE -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">02</span>
+    <h2 class="cs-title">Come si cerca casa oggi</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-lead">
+      Gli studenti si muovono tra gruppi social, passaparola e portali immobiliari. Nessuno di questi strumenti è pensato per loro.
+    </p>
+    <div>
+      <h3 class="cs-sub">Come si trova casa?</h3>
+      <ul class="cs-bars reveal">
+        <li class="cs-bar"><span>Gruppi social</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:100%"></span></span><b>40%</b></li>
+        <li class="cs-bar"><span>Passaparola</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:77.5%"></span></span><b>31%</b></li>
+        <li class="cs-bar"><span>Siti internet</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:77.5%"></span></span><b>31%</b></li>
+        <li class="cs-bar"><span>Agenzia immobiliare</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:17.5%"></span></span><b>7%</b></li>
+        <li class="cs-bar"><span>Università</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:5%"></span></span><b>2%</b></li>
+        <li class="cs-bar"><span>Annuncio in bacheca</span><span class="cs-bar-track"><span class="cs-bar-fill" style="--v:2.5%"></span></span><b>1%</b></li>
+      </ul>
+      <p class="cs-source">Fonte: “9mq | Perimetri dell’abitare”, Pedri Stocco e Rizzi, 2024.</p>
+    </div>
+    <div class="cs-cards">
+      <div class="cs-card">
+        <h3>Gruppi social</h3>
+        <p>Offerte in tempo reale e contatto diretto con i proprietari, ma informazioni poco chiare e spesso inaffidabili.</p>
+      </div>
+      <div class="cs-card">
+        <h3>Portali immobiliari</h3>
+        <p>Filtri e interfacce professionali, ma pensati per il mercato generale, non per contratti flessibili o brevi.</p>
+      </div>
+      <div class="cs-card">
+        <h3>Agenzie e passaparola</h3>
+        <p>Le agenzie sono sicure ma costose; il passaparola costa poco ma dipende dalle conoscenze di ognuno.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · IL CONCEPT -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">03</span>
+    <h2 class="cs-title">Il concept</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-lead">
+      Un'unica app che accompagna lo studente dalla ricerca della stanza fino alla fine del contratto, e che trasforma i giorni in cui l'alloggio resta vuoto in un vantaggio per tutti.
+    </p>
+    <div class="cs-features">
+      <div class="cs-feature">
+        <span class="cs-feature-num">A</span>
+        <h3>Cerca</h3>
+        <p>Si parte dall'università che si frequenterà e dalla data di trasferimento, poi si filtra per costo, numero di coinquilini e distanza.</p>
+      </div>
+      <div class="cs-feature">
+        <span class="cs-feature-num">B</span>
+        <h3>Firma</h3>
+        <p>Il contratto si crea direttamente nell'app oppure si scarica in versione cartacea da compilare di persona.</p>
+      </div>
+      <div class="cs-feature">
+        <span class="cs-feature-num">C</span>
+        <h3>Gestisci</h3>
+        <p>Bollette, documenti e spese in un'area personale; chat con proprietario, coinquilini e ospiti.</p>
+      </div>
+      <div class="cs-feature cs-feature--accent">
+        <span class="cs-feature-num">D</span>
+        <h3>Subaffitta</h3>
+        <p>Dal calendario lo studente indica quando lascerà libera la stanza: un altro studente in viaggio può affittarla. Il proprietario guadagna, lo studente risparmia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · IDENTITÀ VISIVA -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">04</span>
+    <h2 class="cs-title">Identità visiva</h2>
+  </header>
+  <div class="cs-body">
+    <div>
+      <h3 class="cs-sub">Logo</h3>
+      <p class="cs-text">Il logotipo è composto con il carattere variabile Scale VF. Ho modificato i glifi finali, “ify”, perché ricordino il profilo di una casa.</p>
+    </div>
+    <div class="cs-grid-2">
+      <figure class="cs-figure">
+        <img width="2000" height="1050" loading="lazy" decoding="async" src="../Nestify/WEBP/web/logo-960.webp" srcset="../Nestify/WEBP/web/logo-960.webp 960w, ../Nestify/WEBP/web/logo-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 30vw" alt="Logotipo Nestify">
+      </figure>
+      <figure class="cs-figure">
+        <img width="2001" height="2287" loading="lazy" decoding="async" src="../Nestify/WEBP/web/logo-costruzione-960.webp" srcset="../Nestify/WEBP/web/logo-costruzione-960.webp 960w, ../Nestify/WEBP/web/logo-costruzione-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 30vw" alt="Costruzione del logotipo Nestify: inclinazione a 20°, area di rispetto e forma della casa">
+      </figure>
+    </div>
+
+    <div>
+      <h3 class="cs-sub">Icona dell'app</h3>
+      <p class="cs-text">L'icona isola la “y” del logotipo, declinata nei colori della palette.</p>
+    </div>
+    <div class="cs-grid-2">
+      <figure class="cs-figure">
+        <img width="1400" height="1314" loading="lazy" decoding="async" src="../Nestify/WEBP/web/icona-varianti-960.webp" srcset="../Nestify/WEBP/web/icona-varianti-960.webp 960w, ../Nestify/WEBP/icona-varianti.webp 1400w" sizes="(max-width: 768px) 90vw, 30vw" alt="Icona dell'app Nestify nelle quattro varianti di colore">
+      </figure>
+      <figure class="cs-figure">
+        <img width="1400" height="1367" loading="lazy" decoding="async" src="../Nestify/WEBP/web/icona-app-960.webp" srcset="../Nestify/WEBP/web/icona-app-960.webp 960w, ../Nestify/WEBP/icona-app.webp 1400w" sizes="(max-width: 768px) 90vw, 30vw" alt="Costruzione dell'icona dell'app Nestify sulla griglia">
+      </figure>
+    </div>
+
+    <div>
+      <h3 class="cs-sub">Colori</h3>
+      <p class="cs-text">Cinque tinte pensate per lo schermo. Seguendo i ruoli colore di Material Design 3, il blu elettrico segna le azioni principali, il rosa gli elementi secondari, come lo stato attivo della navigazione, e il giallo quelli terziari, come badge e notifiche.</p>
+    </div>
+    <div class="cs-palette">
+      <div class="cs-swatch"><span class="cs-swatch-chip" style="background:#665CEB"></span><b>Blu elettrico</b><span>#665CEB · Primario</span></div>
+      <div class="cs-swatch"><span class="cs-swatch-chip" style="background:#F091DE"></span><b>Rosa</b><span>#F091DE · Secondario</span></div>
+      <div class="cs-swatch"><span class="cs-swatch-chip" style="background:#E3F5A6"></span><b>Giallo</b><span>#E3F5A6 · Terziario</span></div>
+      <div class="cs-swatch"><span class="cs-swatch-chip" style="background:#333B40"></span><b>Nero</b><span>#333B40 · Testi</span></div>
+      <div class="cs-swatch"><span class="cs-swatch-chip cs-swatch-chip--light" style="background:#F5F5F5"></span><b>Bianco</b><span>#F5F5F5 · Sfondi</span></div>
+    </div>
+
+    <div class="cs-grid-2 cs-grid-2--center">
+      <div>
+        <h3 class="cs-sub">Tipografia</h3>
+        <p class="cs-text">Due caratteri. Scale VF dà riconoscibilità al brand ed è usato nella comunicazione: social, manifesti, video. Inter è il carattere dell'interfaccia: l'altezza della x elevata lo rende molto leggibile anche a corpi piccoli.</p>
+      </div>
+      <figure class="cs-figure">
+        <img width="1601" height="1850" loading="lazy" decoding="async" src="../Nestify/WEBP/web/tipografia-960.webp" srcset="../Nestify/WEBP/web/tipografia-960.webp 960w, ../Nestify/WEBP/tipografia.webp 1601w" sizes="(max-width: 768px) 90vw, 30vw" alt="Specimen dei caratteri Scale VF e Inter">
+      </figure>
+    </div>
+
+    <div class="cs-grid-2 cs-grid-2--center">
+      <div>
+        <h3 class="cs-sub">Icone</h3>
+        <p class="cs-text">Un set disegnato su una griglia di 32 × 32 px, con keyline basate su cerchio, quadrato e rettangoli orizzontale e verticale, così che tutte le icone abbiano lo stesso peso visivo.</p>
+      </div>
+      <figure class="cs-figure">
+        <img width="1601" height="2271" loading="lazy" decoding="async" src="../Nestify/WEBP/web/icone-960.webp" srcset="../Nestify/WEBP/web/icone-960.webp 960w, ../Nestify/WEBP/icone.webp 1601w" sizes="(max-width: 768px) 90vw, 30vw" alt="Icone di Nestify per home, profilo, messaggi, calendario, ricerca e posta, costruite su griglia">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · ESPERIENZA UTENTE -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">05</span>
+    <h2 class="cs-title">Esperienza utente</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-lead">
+      Dalle interviste sono emersi tre utenti, con bisogni diversi, che si incontrano sulla stessa piattaforma.
+    </p>
+    <div class="cs-personas">
+      <div class="cs-persona">
+        <img width="466" height="466" loading="lazy" decoding="async" src="../Nestify/WEBP/persona-1.webp" alt="">
+        <h3>Marco, 21 anni</h3>
+        <span class="cs-persona-role">Studente fuori sede</span>
+        <p>“Voglio un alloggio economico e vicino all'università, per spostarmi meno e concentrarmi sullo studio.”</p>
+      </div>
+      <div class="cs-persona">
+        <img width="466" height="466" loading="lazy" decoding="async" src="../Nestify/WEBP/persona-2.webp" alt="">
+        <h3>Ana, 47 anni</h3>
+        <span class="cs-persona-role">Proprietaria di immobili</span>
+        <p>“Voglio inquilini affidabili, per avere una rendita costante e gestire bene la casa.”</p>
+      </div>
+      <div class="cs-persona">
+        <img width="466" height="466" loading="lazy" decoding="async" src="../Nestify/WEBP/persona-3.webp" alt="">
+        <h3>Emma, 23 anni</h3>
+        <span class="cs-persona-role">Studentessa viaggiatrice</span>
+        <p>“Voglio alloggi temporanei economici e accoglienti, per viaggiare senza superare il budget.”</p>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="cs-sub">Scenari</h3>
+      <p class="cs-text">Per ogni persona ho tracciato un percorso in cinque passaggi: touchpoint, attività e criticità, dalla registrazione alla fine del contratto.</p>
+    </div>
+    <figure class="cs-figure">
+      <img width="2322" height="812" loading="lazy" decoding="async" src="../Nestify/WEBP/web/scenario-1-1600.webp" srcset="../Nestify/WEBP/web/scenario-1-960.webp 960w, ../Nestify/WEBP/web/scenario-1-1600.webp 1600w, ../Nestify/WEBP/scenario-1.webp 2322w" sizes="(max-width: 768px) 90vw, 60vw" alt="Scenario dello studente fuori sede: touchpoint, attività e criticità in cinque passaggi">
+      <figcaption>Scenario #1 · Marco, studente fuori sede</figcaption>
+    </figure>
+    <figure class="cs-figure">
+      <img width="2319" height="806" loading="lazy" decoding="async" src="../Nestify/WEBP/web/scenario-2-1600.webp" srcset="../Nestify/WEBP/web/scenario-2-960.webp 960w, ../Nestify/WEBP/web/scenario-2-1600.webp 1600w, ../Nestify/WEBP/scenario-2.webp 2319w" sizes="(max-width: 768px) 90vw, 60vw" alt="Scenario della proprietaria di immobili in cinque passaggi">
+      <figcaption>Scenario #2 · Ana, proprietaria di immobili</figcaption>
+    </figure>
+    <figure class="cs-figure">
+      <img width="2128" height="888" loading="lazy" decoding="async" src="../Nestify/WEBP/web/scenario-3-1600.webp" srcset="../Nestify/WEBP/web/scenario-3-960.webp 960w, ../Nestify/WEBP/web/scenario-3-1600.webp 1600w, ../Nestify/WEBP/scenario-3.webp 2128w" sizes="(max-width: 768px) 90vw, 60vw" alt="Scenario della studentessa viaggiatrice in cinque passaggi">
+      <figcaption>Scenario #3 · Emma, studentessa viaggiatrice</figcaption>
+    </figure>
+
+    <div class="cs-grid-2 cs-grid-2--center">
+      <div>
+        <h3 class="cs-sub">Architettura</h3>
+        <p class="cs-text">L'app è divisa in quattro sezioni, una per ogni esigenza: ricerca dell'alloggio, calendario dei giorni liberi, chat con studenti, proprietario e ospiti, area personale per spese e documenti. La griglia è di 4 colonne da 72 px.</p>
+      </div>
+      <figure class="cs-figure">
+        <img width="1800" height="2157" loading="lazy" decoding="async" src="../Nestify/WEBP/web/architettura-960.webp" srcset="../Nestify/WEBP/web/architettura-960.webp 960w, ../Nestify/WEBP/web/architettura-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 30vw" alt="Architettura dell'app Nestify: home, chat, calendario, area personale, ricerca, offerta e contratto">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · INTERFACCIA -->
+<section class="cs-section cs-section--wide">
+  <header class="cs-head">
+    <span class="cs-num">06</span>
+    <h2 class="cs-title">L'interfaccia</h2>
+  </header>
+  <div class="cs-body">
+    <div class="cs-screens" aria-label="Schermate dell'app Nestify">
+      <figure><img width="393" height="845" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-home.webp" alt="Home: scelta dell'università e della data di trasferimento"><figcaption>Home</figcaption></figure>
+      <figure><img width="393" height="854" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-ricerca.webp" alt="Risultati di ricerca con filtri per costo, coinquilini e distanza"><figcaption>Ricerca</figcaption></figure>
+      <figure><img width="393" height="847" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-offerta.webp" alt="Dettaglio di un'offerta: monolocale a Venezia, 450 euro al mese"><figcaption>Offerta</figcaption></figure>
+      <figure><img width="393" height="845" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-contratto.webp" alt="Pagina del contratto da condividere o scaricare"><figcaption>Contratto</figcaption></figure>
+      <figure><img width="393" height="845" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-messaggi.webp" alt="Messaggi divisi tra ospiti, host e studenti"><figcaption>Messaggi</figcaption></figure>
+      <figure><img width="393" height="845" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-chat.webp" alt="Chat con il proprietario e invio del contratto"><figcaption>Chat</figcaption></figure>
+      <figure><img width="393" height="845" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-profilo.webp" alt="Profilo con contratto, alloggio, notifiche e impostazioni"><figcaption>Profilo</figcaption></figure>
+      <figure><img width="393" height="852" loading="lazy" decoding="async" src="../Nestify/WEBP/screen-profilo-pubblico.webp" alt="Scheda pubblica dello studente"><figcaption>Scheda studente</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · STRATEGIA -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">07</span>
+    <h2 class="cs-title">Strategia</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-lead">
+      “Ridurre i costi d'affitto per gli studenti fuori sede e offrire contratti più flessibili tramite una piattaforma digitale.”
+    </p>
+    <p class="cs-text">
+      Accanto al progetto di servizio ho costruito l'analisi strategica: SWOT, PESTEL, mappa degli stakeholder e business model canvas. Ne è uscito un modello sostenibile basato su tre fonti di ricavo.
+    </p>
+    <div class="cs-cards">
+      <div class="cs-card">
+        <h3>Commissioni</h3>
+        <p>Una percentuale sul canone di ogni affitto concluso sulla piattaforma, sia per gli studenti fuori sede sia per gli ospiti temporanei.</p>
+      </div>
+      <div class="cs-card">
+        <h3>Abbonamento premium</h3>
+        <p>Per i proprietari: gestione automatica delle utenze, supporto prioritario e annunci in evidenza.</p>
+      </div>
+      <div class="cs-card">
+        <h3>Partnership</h3>
+        <p>Università e aziende di servizi che integrano le proprie offerte, come fondi e borse di studio per l'alloggio.</p>
+      </div>
+    </div>
+    <figure class="cs-figure">
+      <img width="2400" height="1474" loading="lazy" decoding="async" src="../Nestify/WEBP/web/stakeholder-1600.webp" srcset="../Nestify/WEBP/web/stakeholder-960.webp 960w, ../Nestify/WEBP/web/stakeholder-1600.webp 1600w, ../Nestify/WEBP/stakeholder.webp 2400w" sizes="(max-width: 768px) 90vw, 60vw" alt="Mappa degli stakeholder di Nestify, diretti e indiretti, per livello di interesse">
+      <figcaption>Mappa degli stakeholder</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 08 · START HUB -->
+<section class="cs-section">
+  <header class="cs-head">
+    <span class="cs-num">08</span>
+    <h2 class="cs-title">Start Hub</h2>
+  </header>
+  <div class="cs-body">
+    <p class="cs-text">
+      Nestify è nato come idea imprenditoriale durante Start Hub, il percorso di incubazione dell'Università Iuav di Venezia. Lì ho lavorato sul modello di business e sugli obiettivi a lungo termine, fino al pitch di sette minuti davanti a una giuria di imprenditori.
+    </p>
+    <div class="cs-grid-2">
+      <figure class="cs-figure">
+        <img width="1772" height="989" loading="lazy" decoding="async" src="../Nestify/WEBP/web/pitch-1-960.webp" srcset="../Nestify/WEBP/web/pitch-1-960.webp 960w, ../Nestify/WEBP/web/pitch-1-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 30vw" alt="Pitch di Nestify al pitch day di Start Hub">
+      </figure>
+      <figure class="cs-figure">
+        <img width="1772" height="989" loading="lazy" decoding="async" src="../Nestify/WEBP/web/pitch-2-960.webp" srcset="../Nestify/WEBP/web/pitch-2-960.webp 960w, ../Nestify/WEBP/web/pitch-2-1600.webp 1600w" sizes="(max-width: 768px) 90vw, 30vw" alt="Presentazione di Nestify a Palazzo Badoer">
+      </figure>
+    </div>
+    <p class="cs-source">Palazzo Badoer, pitch day Start Hub, 2024.</p>
+  </div>
+</section>
 
 <!-- OTHER PROJECTS CAROUSEL -->
 <section class="section reveal" id="more-projects">

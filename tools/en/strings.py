@@ -82,6 +82,7 @@ PAGES['index'] = [
     ('alt="Packaging Redbox Series per Diversitech"', 'alt="Redbox Series packaging for Diversitech"'),
     ('alt="Mockup del menu di Noch Caffè"', 'alt="Noch Caffè menu mockup"'),
     ('alt="Mockup del logo Misematch"', 'alt="Misematch logo mockup"'),
+    ('alt="Schermata iniziale dell\'app Nestify su smartphone"', 'alt="Nestify app home screen on a smartphone"'),
 
     # Competenze
     ('>Competenze e strumenti<', '>Skills and tools<'),

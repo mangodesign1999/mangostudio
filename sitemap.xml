@@ -114,6 +114,17 @@
     <lastmod>2026-11-06</lastmod>
   </url>
   <url>
+    <loc>https://mangostudio.it/progetti/nestify</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://mangostudio.it/OG/nestify.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/screen-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/screen-ricerca.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/screen-offerta.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://mangostudio.it/Nestify/WEBP/architettura.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://mangostudio.it/en/</loc>
     <lastmod>2026-12-31</lastmod>
   </url>

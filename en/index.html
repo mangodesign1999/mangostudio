@@ -1470,6 +1470,7 @@
       <button class="filter-btn" onclick="filterProjects('ai-advertising',this)">AI Advertising <sup class="count">0</sup></button>
       <button class="filter-btn" onclick="filterProjects('printing',this)">Print <sup class="count">0</sup></button>
       <button class="filter-btn" onclick="filterProjects('motion',this)">Motion <sup class="count">0</sup></button>
+      <button class="filter-btn" onclick="filterProjects('ui-ux',this)">UI / UX <sup class="count">0</sup></button>
     </div>
 
     <div class="cards-grid" id="cards-grid">
@@ -1595,13 +1596,28 @@
         </div>
       </div>
 
+      <div class="card card-c2 reveal" data-cat="ui-ux">
+        <div class="card-bg" style="background: #c1c1c1;">
+            <img src="../Nestify/WEBP/web/cover-960.webp" srcset="../Nestify/WEBP/web/cover-960.webp 960w, ../Nestify/WEBP/web/cover-1600.webp 1600w" sizes="(max-width: 900px) 60vw, 30vw" alt="Nestify app home screen on a smartphone" style="object-fit: contain;" loading="lazy" decoding="async">
+          </div>
+        <div class="card-overlay">
+          <div class="card-top">
+            <span class="card-num">08</span>
+          </div>
+          <div class="card-bottom">
+            <h3 class="card-name"><a class="card-link" href="../progetti/nestify" draggable="false">Nestify</a></h3>
+            <div class="card-type">UI / UX · 2025</div>
+          </div>
+        </div>
+      </div>
+
       <div class="card card-c5 reveal" data-cat="motion">
         <div class="card-bg">
           <video src="../Motion/Composition%201.mp4" poster="../OG/poster-particles.jpg" preload="none" muted loop playsinline data-lazy-video></video>
         </div>
         <div class="card-overlay">
           <div class="card-top">
-            <span class="card-num">08</span>
+            <span class="card-num">09</span>
           </div>
           <div class="card-bottom">
             <h3 class="card-name"><a class="card-link" href="progetti/experiment-1" draggable="false">Particles</a></h3>
@@ -1616,7 +1632,7 @@
           </div>
         <div class="card-overlay">
           <div class="card-top">
-            <span class="card-num">09</span>
+            <span class="card-num">10</span>
           </div>
           <div class="card-bottom">
             <h3 class="card-name"><a class="card-link" href="progetti/redbox-series" draggable="false">Redbox Series</a></h3>
@@ -1631,7 +1647,7 @@
           </div>
         <div class="card-overlay">
           <div class="card-top">
-            <span class="card-num">10</span>
+            <span class="card-num">11</span>
           </div>
           <div class="card-bottom">
             <h3 class="card-name"><a class="card-link" href="progetti/noch-caffe" draggable="false">Noch Caffè</a></h3>
@@ -1646,7 +1662,7 @@
           </div>
         <div class="card-overlay">
           <div class="card-top">
-            <span class="card-num">11</span>
+            <span class="card-num">12</span>
           </div>
           <div class="card-bottom">
             <h3 class="card-name"><a class="card-link" href="progetti/misematch" draggable="false">Misematch</a></h3>
@@ -1661,27 +1677,11 @@
         </div>
         <div class="card-overlay">
           <div class="card-top">
-            <span class="card-num">12</span>
+            <span class="card-num">13</span>
           </div>
           <div class="card-bottom">
             <h3 class="card-name"><a class="card-link" href="progetti/mad" draggable="false">MAD Museum</a></h3>
             <div class="card-type">Motion Design · 2022</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="card card-c2 reveal" data-cat="ui-ux"
-        onclick="window.location.href='../progetti/nestify'" style="display: none !important;">
-        <div class="card-bg"
-          style="background-image: url('../Nestify/WEBP/web/problema-960.webp'); background-size: cover; background-position: center;">
-        </div>
-        <div class="card-overlay">
-          <div class="card-top">
-            <span class="card-num">09</span>
-          </div>
-          <div class="card-bottom">
-            <div class="card-name">Nestify</div>
-            <div class="card-type">UI / UX · 2025</div>
           </div>
         </div>
       </div>
@@ -1882,7 +1882,8 @@
         'visual-identity': 0,
         'ai-advertising': 0,
         'printing': 0,
-        'motion': 0
+        'motion': 0,
+        'ui-ux': 0
       };
       cards.forEach(card => {
         if (card.style.display === 'none' || card.getAttribute('style')?.includes('display: none')) {
